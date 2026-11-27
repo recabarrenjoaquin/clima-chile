@@ -1,0 +1,4 @@
+fecha_hora_dato,ciudad,temperatura_c,humedad_pct,precipitacion_mm,viento_kmh,fecha_hora_descarga
+2026-11-27 13:45,Santiago,28.9,34,0.0,5.2,2026-11-27 13:50
+2026-11-27 13:45,Valparaíso,22.3,68,0.0,15.9,2026-11-27 13:50
+2026-11-27 13:45,Concepción,19.7,74,0.0,11.7,2026-11-27 13:50
